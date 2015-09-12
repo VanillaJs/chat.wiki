@@ -1,11 +1,11 @@
 На сервере есть события сокетов такие как:
 Как вызывать или слушать событи и какие они бывают 
-1) join - событие вызывается на клиенте, для изменения комнаты и количества пользователей в комнате
+1. join - событие вызывается на клиенте, для изменения комнаты и количества пользователей в комнате
 Пример использования отправка: 
 this.socket.emit('join', {
         newRoom: room
     });
-2) message - стандартное событие сокета 
+2. message - стандартное событие сокета 
 Пример использования : 
     Отправка
     this.socket.emit('message', message);
@@ -16,7 +16,7 @@ this.socket.emit('join', {
         $('#messages').append(newElement);
     }); 
 
-3)rooms - событие возвращает объект io.sockets.manager.rooms
+3. rooms - событие возвращает объект io.sockets.manager.rooms
 // Вывод списка доступных комнат
     прослушивание
     socket.on('rooms', function(rooms) {
@@ -34,21 +34,21 @@ this.socket.emit('join', {
             $('#send-message').focus();
         });
     });
-4)nameAttempt - событие изменение ника пользователя , на сервере происходит перезапись ника в пользователя
+4. nameAttempt - событие изменение ника пользователя , на сервере происходит перезапись ника в пользователя
 case 'nick':
             words.shift();
             var name = words.join(' ');
             // Обработка попыток изменения имени пользователя чата
             this.socket.emit('nameAttempt', name);
             break;
-5)joinResult - событие возвращает объект вида {room: "%room%"}, обновляет список комнат
+5. joinResult - событие возвращает объект вида {room: "%room%"}, обновляет список комнат
 Пример использования : 
 прослушивание
 socket.on('joinResult', function(result) {
         $('#room').text(result.room);
         $('#messages').append(divSystemContentElement('Вы поменяли комнату.'));
     });
-6) nameResult - событие генерируется (вызываетя при подключении)на сервере. Возвращает объект типа {name:"%Имя%", "success":boolean}
+6. nameResult - событие генерируется (вызываетя при подключении)на сервере. Возвращает объект типа {name:"%Имя%", "success":boolean}
 Пример использования: 
 прослушивание
  socket.on('nameResult', function(result) {
