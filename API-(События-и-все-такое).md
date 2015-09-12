@@ -75,3 +75,10 @@ socket.on('joinResult', function(result) {
         $('#messages').append(divSystemContentElement(message));
     });
 ```
+
+7 disconnect - событие вызывается при отключении пользователя от сервера (закрытие вкладки)
+```javascript
+   socket.on("disconnect", function(){
+        console.log("client disconnected from server");
+    });
+```
