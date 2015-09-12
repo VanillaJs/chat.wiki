@@ -1,3 +1,5 @@
+## Git инструкция по работе
+
 * Клонирование репозитория
 ```
     git clone https://github.com/VanillaJs/chat
