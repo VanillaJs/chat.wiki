@@ -18,7 +18,7 @@ this.socket.emit('join', {
 
 3. rooms - событие возвращает объект io.sockets.manager.rooms
 // Вывод списка доступных комнат
-    прослушивание
+    прослушивание : 
     socket.on('rooms', function(rooms) {
         $('#room-list').empty();
         for(var room in rooms) {
