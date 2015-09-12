@@ -27,7 +27,7 @@ cd /vjs/chat/tools && ls /vjs/chat/tools/ | xargs chmod +x
 
 * Дописать в `crontab -e` скрипт запуска
 ```
-* * * * * /vjs/chat/tools/checkIfNewRevision.sh && /vjs/chat/tools/reBuildProject.sh
+* * * * *  cd /vjs/chat/tools ./checkIfNewRevision.sh && ./reBuildProject.sh
 
 ```
 
@@ -36,18 +36,18 @@ cd /vjs/chat/tools && ls /vjs/chat/tools/ | xargs chmod +x
 export PATH="/brew/bin:$PATH"
 export MANPATH="/brew/share/man:$MANPATH"
 export INFOPATH="/brew/share/info:$INFOPATH"
-cd /vjs/chat/server &&
+cd ../server &&
 npm install &&
-cd /vjs/chat/web &&
+cd ../web &&
 npm install &&
-cd /vjs/chat/web &&
+cd ../web &&
 rm -rf build &&
 gulp build &&
 ps -ax | grep 'node app.js\|node server.js' | grep -v grep | awk '{print $1}' | xargs kill -9 &&
-cd /vjs/chat/server && node app.js
+cd ../server && node app.js
 ```
 
 * checkIfNewRevision.sh
 ```
-cd /vjs/chat && git rev-parse HEAD > /vjs/.githead && git pull && [ `cat /vjs/.githead` != `git rev-parse HEAD` ]
+cd .. && git rev-parse HEAD > ../.githead && git pull && [ `cat ../.githead` != `git rev-parse HEAD` ]
 ```
