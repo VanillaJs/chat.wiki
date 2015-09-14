@@ -32,21 +32,28 @@ cd /vjs/chat/tools && ls /vjs/chat/tools/ | xargs chmod +x
 
 * reBuildProject.sh
 ```
+#!/usr/bin/env bash
+
 export PATH="/brew/bin:$PATH"
 export MANPATH="/brew/share/man:$MANPATH"
 export INFOPATH="/brew/share/info:$INFOPATH"
-cd ../server &&
-npm install &&
-cd ../web &&
-npm install &&
-cd ../web &&
-rm -rf build &&
-gulp build &&
-ps -ax | grep 'node app.js\|node server.js' | grep -v grep | awk '{print $1}' | xargs kill -9 &&
+
+cd ../server
+npm install 
+cd ../web 
+npm install
+cd ../web
+rm -rf build
+gulp build
+ps -ax | grep 'node' | grep -v grep | awk '{print $1}' | xargs kill -9
 cd ../server && node app.js
 ```
 
 * checkIfNewRevision.sh
 ```
-git rev-parse HEAD > /tmp/.githead && git pull && [ `cat /tmp/.githead` != `git rev-parse HEAD` ]
+#!/usr/bin/env bash
+
+git rev-parse HEAD > /tmp/.githead
+git pull
+ [[ `cat /tmp/.githead` != `git rev-parse HEAD` ]] || [[ -z $(pgrep "node") ]]
 ```
