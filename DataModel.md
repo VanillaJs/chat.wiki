@@ -7,4 +7,4 @@
 * users
 
 Модель которую обсуждали (хранение сообщений в формате serialized массива )
-![Model]https://www.dropbox.com/s/qd3o5ubr8q4o9gm/Untitled.svg?dl=0
+![Model](https://www.dropbox.com/s/qd3o5ubr8q4o9gm/Untitled.svg)
