@@ -6,5 +6,6 @@
 
 * users
 
+[Источник](http://www.dropbox.com/s/vfzazmfs88urnfa/Untitled.png)
 Модель которую обсуждали (хранение сообщений в формате serialized массива )
 ![Model](https://www.dropbox.com/s/vfzazmfs88urnfa/Untitled.png)
