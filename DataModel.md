@@ -7,4 +7,4 @@
 * users
 
 Модель которую обсуждали (хранение сообщений в формате serialized массива )
-![Model](https://habrastorage.org/files/5eb/675/2ec/5eb6752ecb2f450d816239def9042b8f.png)
+![Model](https://habrastorage.org/files/a3b/836/10d/a3b83610d2114439ae04eb4024f81e6d.png)
