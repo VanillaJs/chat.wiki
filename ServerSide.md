@@ -1,14 +1,23 @@
 Настройка `server/config/config.json`
 
 mongo database `server/db`
+
 Обработка ошибок `server/error`
+
 Логика приложения должна лежать в `server/lib`
+
 Посредники вызываемые при работе приложения в определенном порядке(нужно явно куазывать в `server/server.js`)
+
 Модели спроектированные в mongoose папка `server/models`
+
 Роутинг и обработка запросов `server/routes/index.js`
+
 Логика работы сервера (сокетная) `server/socket/index.js`
+
 обработчики событий лежат в папке `server/socket/types` , где названия файла обработчки событий сущности (socket)
+
 `server/server.js` - главный файл сервера 
+
 `server/app.js` - файл запускающий сервер 
 ```
 app.use(require('./middleware/loadUser'));
