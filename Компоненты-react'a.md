@@ -13,8 +13,6 @@
 ###Header
 ![Header](https://dl.dropboxusercontent.com/u/80754907/components/header.jpg)
 
-Краткое описание логики, на какие события подписана и т.д
-
 
 ###UserInfo
 
