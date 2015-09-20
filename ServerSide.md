@@ -6,7 +6,10 @@ mongo database `server/db`
 
 Логика приложения должна лежать в `server/lib`
 
-Посредники вызываемые при работе приложения в определенном порядке(нужно явно куазывать в `server/server.js`)
+Посредники вызываемые при работе приложения в определенном порядке `server/middleware`(нужно явно куазывать в `server/server.js`)
+```
+app.use(require('./middleware/loadUser'));
+```
 
 Модели спроектированные в mongoose папка `server/models`
 
@@ -19,9 +22,7 @@ mongo database `server/db`
 `server/server.js` - главный файл сервера 
 
 `server/app.js` - файл запускающий сервер 
-```
-app.use(require('./middleware/loadUser'));
-```
+
 ## Файловая структура backend части
 ```
 ├── serever
