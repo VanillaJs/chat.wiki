@@ -4,3 +4,4 @@
 * [GIT](https://github.com/VanillaJs/chat/wiki/GIT)
 * [Administering](https://github.com/VanillaJs/chat/wiki/Administering)
 * [Frontend](https://github.com/VanillaJs/chat/wiki/Frontend)
+* [Client-server data exchange](https://github.com/VanillaJs/chat/wiki/Client-server-data-exchange-protocol)
