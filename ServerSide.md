@@ -17,7 +17,7 @@ app.use(require('./middleware/loadUser'));
 
 Логика работы сервера (сокетная) `server/socket/index.js`
 
-обработчики событий лежат в папке `server/socket/types` , где названия файла обработчки событий сущности (socket)
+обработчики событий лежат в папке `server/socket/types` , где названия файла - обработчик событий сущности (socket)
 
 `server/server.js` - главный файл сервера 
 
