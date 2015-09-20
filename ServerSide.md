@@ -1,4 +1,5 @@
 Настройка `server/config/config.json`
+
 mongo database `server/db`
 Обработка ошибок `server/error`
 Логика приложения должна лежать в `server/lib`
