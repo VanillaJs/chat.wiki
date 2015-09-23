@@ -23,6 +23,7 @@ export INFOPATH="/brew/share/info:$INFOPATH"
 ```
 brew install node
 cd /vjs/chat/tools && ls /vjs/chat/tools/ | xargs chmod +x
+brew install mongodb
 ```
 
 * Дописать в `crontab -e` скрипт запуска
