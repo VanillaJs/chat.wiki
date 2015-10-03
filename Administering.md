@@ -28,7 +28,7 @@ brew install mongodb
 
 * Дописать в `crontab -e` скрипт запуска
 ```
-* * * * *  cd /vjs/chat/tools && ./checkIfNewRevision.sh && ./reBuildProject.sh
+* * * * *  cd /vjs/chat/ && ./tools/checkIfNewRevision.sh && ./tools/reBuildProject.sh
 ```
 
 * reBuildProject.sh
