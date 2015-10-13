@@ -31,12 +31,6 @@ server
 │   ├── index.js
 │   └── production.config.json
 ├── db
-│   ├── journal
-│   ├── local.0
-│   ├── local.ns
-│   ├── mongod.lock
-│   ├── test.0
-│   └── test.ns
 ├── error
 │   └── index.js
 ├── lib
